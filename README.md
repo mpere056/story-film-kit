@@ -1,4 +1,4 @@
-# Story video kit
+# Story Film Kit
 
 Everything we use to make short, tall, animated story videos (TikTok, Shorts, Reels): how to write them, how to plan, build, light, animate, score and check them, and what we learned by taking successful ones apart.
 
@@ -52,7 +52,7 @@ git ignores `films/`, `voices/`, `references/`, `local.sh` and every video, so y
 
 ## Reusing this
 
-No licence has been chosen yet, so please ask before you copy the code or text into your own project. The programs it calls (Blender, ffmpeg, the voice and speech tools) have their own licences.
+Free to use, change and share, even in paid work, under the [MIT licence](LICENSE). Keep the copyright notice when you copy the code or the guides. The films you make with it are yours. The programs it calls (Blender, ffmpeg, the voice and speech tools) have their own licences.
 
 ## How sure is any of this?
 
