@@ -4,6 +4,8 @@ Everything we use to make short, tall, animated story videos (TikTok, Shorts, Re
 
 It contains **no finished videos**, no clips or pictures from the videos we studied, and no recordings of real people.
 
+**See what it makes:** a 61-second Christmas film, on [YouTube](https://www.youtube.com/shorts/-0xmVV5Cpfo) or [Instagram](https://www.instagram.com/reel/DhX6zPGRLX_/).
+
 ## Start
 
 1. **[START_HERE.md](START_HERE.md)** takes you from an idea to a finished film in eight steps. Read it first. If two pages disagree, it wins.
@@ -33,7 +35,7 @@ That makes `films/my_film`, a copy of a tiny film to build on: [how to use it](s
 
 Claude Code wrote nearly all of this with a person directing: choosing ideas, giving notes, and saying yes or no. The tools let it write a scene as Python, render it in Blender, look at the pictures and fix what it sees. No AI video generator is involved.
 
-**A recent example:** a 61-second Christmas film about a snowman who can't come inside, and the friend who brings Christmas out to him. It went from idea to finished film in about a day: three different versions, then rounds of notes on the one we liked. The film isn't in here, but what it taught us is, mostly under [one-shot films set to a song](guides/PRODUCTION_LESSONS.md#one-shot-films-set-to-a-song).
+**A recent example:** [a 61-second Christmas film](https://www.youtube.com/shorts/-0xmVV5Cpfo) about a snowman who can't come inside, and the friend who brings Christmas out to him. It went from idea to finished film in about a day: three different versions, then rounds of notes on the one we liked. The film's own files aren't in here, but what it taught us is, mostly under [one-shot films set to a song](guides/PRODUCTION_LESSONS.md#one-shot-films-set-to-a-song).
 
 **What still needs a person:** watching and listening. Claude can check pictures, timing and loudness, but nearly every note that made our films better came from somebody watching them.
 
@@ -52,7 +54,7 @@ git ignores `films/`, `voices/`, `references/`, `local.sh` and every video, so y
 
 ## Reusing this
 
-Free to use, change and share, even in paid work, under the [MIT licence](LICENSE). Keep the copyright notice when you copy the code or the guides. The films you make with it are yours. The programs it calls (Blender, ffmpeg, the voice and speech tools) have their own licences.
+Free to use, change and share, even in paid work, under the [MIT licence](LICENSE). Keep the copyright notice when you copy the code or the guides. The films you make with it are yours. The licence covers what's in this repository, not the films we link to or any song in them. The programs it calls (Blender, ffmpeg, the voice and speech tools) have their own licences.
 
 ## How sure is any of this?
 
