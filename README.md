@@ -29,6 +29,14 @@ That makes `films/my_film`, a copy of a tiny film to build on: [how to use it](s
 | [checks/](checks/README.md) | Programs that check a shot plan and a finished film |
 | [viewer_tests/](viewer_tests/README.md) | Testing with AI viewers: what it can and can't tell you |
 
+## Made with Claude
+
+Claude Code wrote nearly all of this with a person directing: choosing ideas, giving notes, and saying yes or no. The tools let it write a scene as Python, render it in Blender, look at the pictures and fix what it sees. No AI video generator is involved.
+
+**A recent example:** a 61-second Christmas film about a snowman who can't come inside, and the friend who brings Christmas out to him. It went from idea to finished film in about a day: three different versions, then rounds of notes on the one we liked. The film isn't in here, but what it taught us is, mostly under [one-shot films set to a song](guides/PRODUCTION_LESSONS.md#one-shot-films-set-to-a-song).
+
+**What still needs a person:** watching and listening. Claude can check pictures, timing and loudness, but nearly every note that made our films better came from somebody watching them.
+
 ## What you need
 
 - **Blender 5.2** and **ffmpeg**

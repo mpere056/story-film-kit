@@ -140,6 +140,9 @@ These come from estimates on finished mixes, which are weak evidence. Change the
 - **Don't encode the sound twice.** A second AAC pass pushed our phone copy's peaks from -1.8 to -0.7 dB.
 - **A master chain to start from:** `loudnorm=I=-14:TP=-1:LRA=3` in FFmpeg, once, at the very end.
 - **Songs have their own rules.** A song's cymbals set off the hiss check, and any bells you add must be notes from the song's key. See [One shot, one song](../analyses/17_ONE_SHOT_SONG.md).
+- **Measure every three seconds, not only the whole film.** One of ours averaged -14.1 LUFS, but the song dropped by about 13 dB for seven seconds. We lifted that part by 6 dB, with slow ramps on both sides, so it stayed softer without vanishing.
+- **A film carried by a song can be louder.** One reference measured -5.6 LUFS and was squashed flat. We stopped at about -11, where the limiter seldom held anything back by more than 3 dB. That's our choice, not a rule.
+- **If the song is added in the app, set the effects by their distance under it.** In our mix they sat 3 dB under the song. The effects-only file, made to a level of its own, would have sat 10 dB under. Measure both, and match the gap.
 
 ## 7. Checks before it goes out
 

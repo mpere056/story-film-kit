@@ -68,6 +68,7 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | Something huge looked small | A still camera for five seconds | Circle it, tilt, and move in on the beat. Keep something beside it to compare with |
 | Two people at a window: we only saw the back of a head | A sheet | Put them side by side |
 | A big payoff was hidden behind somebody | A sheet | Before a payoff, move the camera until the view is clear |
+| A white ramp couldn't be seen on snow | A small test sheet | Never put a prop on its own colour. Wooden planks and lit poles showed at once |
 | A shape was mistaken for something else: a door for eyes, a bowl for a ball | Two people who had never seen the story | Test pictures only, with no sound, on somebody new. Start wide enough to say what it is |
 
 ---
@@ -81,6 +82,7 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | **Two people's shoulders passed through each other** | The director | Leave about 0.6 of a body height between them and turn each a little towards the other. Let a script list every shot where bodies overlap: ours is described in the [starter](../starter/README.md) |
 | **Hair or a plait sank into a coat** when somebody leaned | Looking picture by picture | Look at hair, scarves and sleeves in every lean |
 | Hands went through a window | The director | Check every hand from the side: does it pass the glass? Press it flat *on* the pane and let it stay put while the body sways |
+| **One pair of mittens at a window looked like two** | The director. Mist covered the thumbs but not the hands, and no arms showed | Mist covers all of a thing or none of it. Always show the arm that owns a hand |
 | Drawings on a page, built from tubes and circles, looked poor | The director | Paint anything that fills a third of the picture |
 | A stream of tea missed the cup | Stepping through frames | Check source, path, landing and release on the first, middle and last frame. Turn the pot round its spout while pouring and round its body while carrying. Stop the stream when the pot is upright |
 | A cup was snatched up and came back too slowly | Watching the *next* two seconds, after fixing the pour | If somebody is waiting, they can stop handling things. Last drop, then the pot lands, then the hand lets go |
@@ -105,6 +107,7 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 - **Order:** evidence, eyes, face, action, words.
 - **Play it at normal speed.** Stepping through finds the problem; only motion tells you if it works. Ask "what did they notice?" before you say what you meant.
 - **Cold is a colour and a mouth first.** Ice and shivering alone were missed twice. A blue face, a red nose and chattering teeth worked.
+- **Then let the cold arrive slowly.** Half blue within a second, at 7.5 shakes a second, felt rushed. We let the colour climb over four seconds and shook her four times a second, in short fits, never faster towards the end.
 - **A shiver faster than six shakes a second smears the face.** Hold still for two pictures, then jump: every picture stays sharp.
 - **Never put breath, falling bits or drips in front of the face that tells the story.** Breath goes below the nose. Drips on cheeks look like tears.
 - **Peaceful shut eyes need both lids and a thin curved line.** Fully covered they look missing. The top lid alone looks cross.
@@ -134,6 +137,8 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | The music pumped, had no beat, and was about 20 little pieces | A better version by somebody else | One beat for the whole film, fitted round the voice ([Sound](SOUND.md#fit-it-round-the-voice)) |
 | A word was misheard in every take | Turning takes back into text | Change the word |
 | Bells sounded wrong over a song | Listening | Use only notes from the song's key |
+| Seven seconds were far too quiet for a phone, though the film's average was fine | Loudness measured every 3 seconds | Look at the whole line, not one number ([Sound](SOUND.md#6-the-final-mix)) |
+| Effects would have been buried under a song added in the app | Measuring the effects and the song separately | Set an effects-only file by its distance under the song ([Sound](SOUND.md#6-the-final-mix)) |
 
 ---
 
@@ -142,6 +147,7 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 - **Look at a small sheet of 15 to 20 pictures before anything bigger.** About a minute, and it shows nearly every framing mistake.
 - **Then a moving rough with stand-in voices.** Show the words and the first 30 to 40 seconds together, and stop until there's an answer.
 - **Render only what changed.** One round of notes needed 60 new pictures out of 3,010.
+- **Join old and new pictures where the movement is the same,** then look at the pictures on both sides of every join. Another round needed 588 out of 1,826, in five pieces.
 - **Always render into a new folder.** Old pictures left in a folder end up in the film.
 - **Tell ffmpeg the picture speed when you join.** A list file is read at 25 a second unless you say otherwise. Ours showed every sixth picture twice and dropped the next, so movement jerked. Use `-framerate 30 -i %04d.jpg`, or `-fps_mode passthrough`, then count doubled pictures in the finished file.
 - **Count the pictures before joining them.** In our scripts a range `a-b` leaves out b, and two pictures went missing at the joins.
@@ -159,6 +165,8 @@ No cuts, no speech, no words on screen. From two finished films. See also [One s
 - **Look at where the next line of the song starts** before you choose where to stop.
 - **Give the background something to do on the beat.** A ride was dull until things lit up one by one.
 - **Nearly stop before the biggest moment.**
+- **A big change of place needs a cause you can see.** Everybody was suddenly in the air, and it felt off. A ramp seen from the side, a launch, and a burst that fills the picture made sense of it.
+- **A plain stretch needs company, not a new idea.** For two dull seconds of rolling we added four small characters leaping alongside, one landing every half beat.
 - **To make a film longer, find the question it never asked.** The new part should answer the first part, not add to it.
 - **When a lot is flying about, the camera needs to be twice as far back as you think.**
 - **Fast spinning hides the joke.** Turning at 62% of the true speed let people see who was on it.
@@ -166,7 +174,7 @@ No cuts, no speech, no words on screen. From two finished films. See also [One s
 - **Growing only reads if something stays to compare with.** Keep the last place in the picture for a moment. It can be easier to shrink the world than to grow the hero: light, lens and acting stay the same.
 - **The quiet picture is the one people keep.** After six huge jumps, the best shot was somebody very small. Build the biggest thing first, then go tiny.
 - **Give each place one strong colour.** You know at once you've moved.
-- **A famous song may not be free to use,** above all to promote a business. Check the platform's rule, and keep a copy with only your own effects.
+- **A famous song may not be free to use,** above all to promote a business. Check each platform's rule, and keep a copy with only your own effects. On YouTube, [a Short over one minute with an active copyright claim is blocked](https://support.google.com/youtube/answer/15424877) (read December 2026), so stay under 60 seconds there.
 
 ---
 
