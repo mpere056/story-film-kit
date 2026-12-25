@@ -1,0 +1,5 @@
+{"cast": "The sample film. who = the voice: voices/WHO.wav at the top of the repository (a clean 10 second sample you may use), or the program's own voice if there is none. rate: 1 lively, 0 normal, -1 slow. gap = seconds of quiet before it. show = the words on screen: | splits, * makes gold.",
+ "a1": {"who": "boy", "rate": 1, "gap": 0.15, "text": "She gave me a balloon.", "show": "She gave me|*a balloon."},
+ "a2": {"who": "boy", "rate": 0, "gap": 0.35, "text": "What does it do?", "show": "What does|it do?"},
+ "a3": {"who": "girl", "rate": 1, "gap": 0.35, "text": "It does this!", "show": "It does|*this!"},
+ "a4": {"who": "boy", "rate": 1, "gap": 1.15, "text": "Do it again!", "show": "*Do it again!"}}

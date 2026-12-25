@@ -1,0 +1,51 @@
+# Story video kit
+
+Everything we use to make short, tall, animated story videos (TikTok, Shorts, Reels): how to write them, how to plan, build, light, animate, score and check them, and what we learned by taking successful ones apart.
+
+It contains **no finished videos**, no clips or pictures from the videos we studied, and no recordings of real people.
+
+## Start
+
+1. **[START_HERE.md](START_HERE.md)** takes you from an idea to a finished film in eight steps. Read it first. If two pages disagree, it wins.
+2. Set up the programs (below), then:
+
+```
+bash starter/new.sh my_film
+```
+
+That makes `films/my_film`, a copy of a tiny film to build on: [how to use it](starter/README.md).
+
+> **Not finished yet:** the sample film has not been run from start to finish in this repository, and its free voices haven't been made. Make them first with `bash voice/run.sh` in your new folder. The tools come from films we did finish, but expect to fix small things the first time.
+
+## What's inside
+
+| Folder | What it is |
+|---|---|
+| [guides/](guides/) | How to do each part: story, hooks, series, camera, light, cuts, look, sound, voices, lessons |
+| [analyses/](analyses/README.md) | What we measured in successful videos, and what each study teaches |
+| [starter/](starter/README.md) | A small sample film (not yet tested end to end): words, free voices, clock, scene, sound, music, cut |
+| [film_kit/](film_kit/README.md) | People, clothes, hair, faces, places, light, snow and movement for Blender, all made by code |
+| [audio_kit/](audio_kit/README.md) | Instruments and sound effects made from scratch in Python |
+| [checks/](checks/README.md) | Programs that check a shot plan and a finished film |
+| [viewer_tests/](viewer_tests/README.md) | Testing with AI viewers: what it can and can't tell you |
+
+## What you need
+
+- **Blender 5.2** and **ffmpeg**
+- **Python 3.12** with `pip install -r requirements.txt`
+- **bash** (on Windows, Git Bash)
+- For the free voices: a Python with `chatterbox-tts` and a CUDA build of torch, and one with `faster-whisper`, `librosa` and `soundfile`. A graphics card with 6 GB is enough.
+
+Tell the kit where yours are by making `local.sh` at the top of this folder. git ignores it. The lines to write are in [config.sh](config.sh).
+
+## What's private
+
+git ignores `films/`, `voices/`, `references/`, `local.sh` and every video, so your own films, voice samples and reference videos stay on your computer. **Use only voices, music and pictures you have the right to use.** Take techniques from other people's videos, never their characters, stories, looks, words or tunes.
+
+## Reusing this
+
+No licence has been chosen yet, so please ask before you copy the code or text into your own project. The programs it calls (Blender, ffmpeg, the voice and speech tools) have their own licences.
+
+## How sure is any of this?
+
+The numbers come from a small set of videos that did well, and from a few films of ours. They show what those videos share. They don't prove what gets views.
