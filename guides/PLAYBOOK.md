@@ -8,6 +8,8 @@ Read [START_HERE](../START_HERE.md) first. Where it disagrees with this page, it
 
 ## Pick your kind of video
 
+**A two-minute story that ends, an explainer or a list?** See [One-offs](ONE_OFFS.md).
+
 | | Length | Words, up to | Shape | Opening | Ending |
 |---|---|---|---|---|---|
 | **1. Short joke** | 15 to 25 s | 45 in 20 s | the same thing three times, then it breaks | something odd is already there | a smaller joke, then the first picture |

@@ -2,7 +2,7 @@
 
 python checks/film_check.py FILM.mp4 [--end 53.9]        (--end: where the story stops, if there is an end card)
 
-Runs clear_check (words, stillness) and look_check (richness, movement), measures loudness, steady hiss and silence, looks for black or stuck pictures,
+Runs clear_check (words, stillness) and look_check (richness, movement), measures loudness, steady hiss and fast flashing, looks for black or stuck pictures,
 and writes FILM_check/ next to the film: every half second on numbered sheets, and what was heard with times.
 Then it prints the list only eyes and ears can do. Passing this does not mean the film is good.
 """
@@ -43,6 +43,13 @@ def hiss(film, end=0):
     return float(np.percentile(high, 10) - np.percentile(full, 75))
 
 
+def flashing(film):
+    """The most changes from light to dark, over a quarter of the picture, in any one second, and when."""
+    from flashes import swings
+    T = swings(film)
+    return max([(int(((T >= t) & (T < t + 1)).sum()), t) for t in T], default=(0, 0.0))
+
+
 def pictures(film, out, end=0):
     """Sheets of every half second, and any black or stuck stretch."""
     import cv2
@@ -77,6 +84,8 @@ EYES = """Now the part no program can do:
   [ ] Look through the sheets: does each thing show when it's named? Are heads whole? Is the person the line is about in the middle?
   [ ] Look picture by picture at every hand-over, at props left over from another shot, and at hair, scarves and sleeves sinking into coats.
   [ ] Is every funny touch straight after its cause?
+  [ ] For each line: who does the verb? Is that person doing it, in the picture?
+  [ ] What would somebody take home from it? One line.
   [ ] Look at any close-up of a page, sign or drawing at full size. Is it art?
   [ ] Put it beside the last version. If it's harder to follow, stop."""
 
@@ -90,7 +99,7 @@ if __name__ == "__main__":
     os.makedirs(out, exist_ok=True)
     from clear_check import words
     with ThreadPoolExecutor(6) as ex:
-        J = dict(clear=ex.submit(tool, "clear_check.py", film, *(["--end", str(end)] if end else [])), look=ex.submit(tool, "look_check.py", film), loud=ex.submit(loudness, film), hiss=ex.submit(hiss, film, end), pics=ex.submit(pictures, film, out, end), heard=ex.submit(words, film))
+        J = dict(clear=ex.submit(tool, "clear_check.py", film, *(["--end", str(end)] if end else [])), look=ex.submit(tool, "look_check.py", film), loud=ex.submit(loudness, film), hiss=ex.submit(hiss, film, end), pics=ex.submit(pictures, film, out, end), heard=ex.submit(words, film), flash=ex.submit(flashing, film))
         J = {k: v.result() for k, v in J.items()}
     (lufs, peak), h, (black, stuck, pages) = J["loud"], J["hiss"], J["pics"]
     with open(os.path.join(out, "heard.txt"), "w", encoding="utf-8") as f:
@@ -99,5 +108,7 @@ if __name__ == "__main__":
     print(J["clear"] + "\n" + J["look"].split("\n", 1)[-1])
     print(f"  {mark(-15.5 <= lufs <= -12.5, True)} loudness {lufs:.1f} LUFS (want about -14)    {mark(peak <= -1, peak <= 0)} loudest peak {peak:.1f} dB (want -1 or lower; a phone copy goes over if its sound was encoded twice)")
     print(f"  {mark(h <= HISS_OK, h <= HISS_BAD)} steady hiss {h:.0f} dB against the talking (want {HISS_OK} or lower; people hear static above {HISS_BAD})")
+    n, at = J["flash"]
+    print(f"  {mark(n <= 4, n <= 6)} flashing: at most {n} changes from light to dark in one second, at {at:.1f} s (want 4 or fewer, never over 6: it can make some viewers ill)")
     print(f"  {mark(not black, True)} black pictures: {', '.join(f'{t:.1f}' for t in black[::10][:6]) or 'none'}    {mark(not stuck, True)} stuck pictures: {', '.join(f'{t:.1f} s' for t in stuck[:8]) or 'none'}")
     print(f"  {pages} sheets and heard.txt are in {out}\n\n{EYES}")

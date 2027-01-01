@@ -3,6 +3,7 @@ import pathlib, sys
 P = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(P / "film"))
 from when import CUT, LINES, SAY
+AT = {}                                                                 # {"p2": .30}: in shot p2 the words stand higher up, because a sign or a face is where they usually go. Usual is .84 of the way down
 plain = lambda s: "".join(c for c in s.lower() if c.isalnum())
 
 

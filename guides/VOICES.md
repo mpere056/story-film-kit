@@ -13,6 +13,7 @@ Choosing a tool, casting, directing, recording once, and making every voice soun
 5. **Keep a performance you like.** Clean round it. Don't record it again to fix its speed.
 6. **Slow a voice by 8% at most.** Speed it up by about 5%.
 7. **Everybody at the same loudness and about the same tone.**
+8. **One person, one setting.** The same speed and the same settings from first line to last. Never stretch a line to fill a gap. We did, and one boy sounded like several people and a bit like a robot.
 
 ## Before you use anybody's voice
 
@@ -54,6 +55,7 @@ Pages: [ElevenLabs prices](https://elevenlabs.io/pricing) and [its rule on posti
 3. **Check the words.** Turn every take back into text with a speech program and compare. Some takes add words that aren't in the script.
 4. **Check nobody sounds like anybody else.** Play the storyteller and each character one after the other. A voice-matching program can help: over about 0.45 was confusing in the one we used.
 5. **Play the whole cast in one file** before you settle.
+6. **A boy gets a boy's or a young man's voice.** A light grown-up voice that reads as a girl confuses everybody, whatever the picture shows.
 
 **One fixed storyteller across all your stories** is worth having. In the first eight videos, four sound like the same storyteller. That's our impression, not a fact we could check.
 
@@ -81,6 +83,8 @@ ffmpeg -i line.wav -af "asetrate=55125,aresample=44100,highpass=f=85,acompressor
 - **Record small scenes of two to four lines,** so the telling flows. Long passes flatten after about 20 seconds.
 - **Never direct a storyteller line "quiet, sad".** In one of our films, one line of 23 was sent back: that one. Its pitch moved by only 15 Hz, next to 60 to 100 in the lines around it. **Measure that before mixing.**
 - **The pitch should move a lot.** In the first eight videos it covers 17 to 23 semitones, and the middle half of it 6 to 9, roughly double a flat computer reading.
+- **Check which word is stressed.** Measure the pitch and loudness of each word in a line that matters: the peak must be on the word that carries the meaning. A cheer whose weight falls on the wrong word sounds bored.
+- **Listen to every short whisper and shout on its own, through speech-to-text.** A whisper easily turns into another word.
 - **Put real pauses in yourself.** A tool's own comma pause is a mechanical 0.2 s. Try 0.4 s for a beat and 0.8 to 1.0 s after a reveal.
 - **Stretch one word before a joke** by about 0.15 s.
 - **The word that turns the story gets the stress:** "It was never *his* voice."
@@ -153,10 +157,11 @@ Stand-ins stay until whoever decides says yes to the film *and* to recording. Th
 
 1. **The film follows the voice, not the other way round.** Our real voices came out 8% quicker than the stand-ins (0.27 seconds a word), and the film got better for it. Count on drawing about half the shots again, or pace the stand-ins at 0.27.
 2. **Never make a line twice by accident.** Have the script skip any line that already has a file.
-3. **Check each line:** right words, enough pitch movement, no leftover breath, no gasp at the end.
-4. **Give back the pauses that matter.** A faster voice took a second out of the hero's own shot. Half a second of quiet after the line put it right.
-5. **Move later lines by whole pictures,** and finished shots can be used again.
-6. **Keep the raw recordings.** Every fix starts from them.
+3. **Send the voices alone first,** to whoever decides, before they go into the film.
+4. **Check each line:** right words, enough pitch movement, no leftover breath, no gasp at the end.
+5. **Give back the pauses that matter.** A faster voice took a second out of the hero's own shot. Half a second of quiet after the line put it right.
+6. **Move later lines by whole pictures,** and finished shots can be used again.
+7. **Keep the raw recordings.** Every fix starts from them.
 
 ## Limits
 

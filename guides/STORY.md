@@ -366,6 +366,21 @@ Times and proof: [Five more](../analyses/15_FIVE_MORE.md).
 
 Two more habits of those five: **give the bully one line of reason** (about three seconds is enough), and **give the hero one person on their side,** or who seems to be.
 
+## Patterns 48 to 55, from nine one-off hits (25 Dec)
+
+Proof and limits: [Analysis 19](../analyses/19_ONE_OFF_HITS.md).
+
+| | In one line | Seen |
+|---|---|---|
+| **48. The laughed-at thing** | what the hero is mocked for is exactly, physically, what saves everybody | One Egg's fidgety sister, Rank's rusty key. On one channel this is what most separated hits from flops |
+| **49. The joke that was the key** | hide the answer inside a one-line joke in the first quarter | Ground's cat that never jumps, Glass Town's Kevin |
+| **50. Right rule, wrong reason** | everybody obeys the rule and is wrong about why it exists | Shadow, Ground, Glass Town, One Egg |
+| **51. The tour of ordinary life** | show the impossible rule through soup, baths, weddings and naps, one line and one picture each | all the town stories |
+| **52. Count them again** | a funny family count comes back with gaps in it | Shadow, 13 and 90 |
+| **53. Same picture from the other side** | film "them" reaching up at us, then us reaching up at somebody | Glass Town |
+| **54. The villain hands over the key** | the insult or the punishment is what makes the win possible | Rank, 62 and 101 |
+| **55. End small** | after the biggest event, a shoelace | Ground, One Egg |
+
 ---
 
 # 4. Keeping people watching

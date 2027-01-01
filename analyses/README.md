@@ -1,6 +1,6 @@
 # What we studied, and what each study teaches
 
-These eighteen pages take successful short story videos apart: how they are written, filmed, cut, lit and scored. They are the evidence behind the [guides](../START_HERE.md). If you want to make something now, start there. Come here when you want to know *why* a rule exists, or to check a number.
+These twenty-five pages take successful short story videos apart: how they are written, filmed, cut, lit and scored. They are the evidence behind the [guides](../START_HERE.md). If you want to make something now, start there. Come here when you want to know *why* a rule exists, or to check a number.
 
 **Not connected.** We have no link with the people who made these videos, and they haven't endorsed this. The nicknames are ours. What we say about why something works is opinion.
 
@@ -50,7 +50,7 @@ There is also one 42-second song animation with no speech, in Analysis 17.
 
 "The eleven hits" in these pages means the first parts of Squishy, Donut and Boxer, and the eight single first parts.
 
-## The eighteen analyses
+## The twenty-five analyses
 
 | | What it teaches |
 |---|---|
@@ -72,8 +72,15 @@ There is also one 42-second song animation with no speech, in Analysis 17.
 | [16 · The last five seconds](16_LAST_FIVE_SECONDS.md) | The end is an event, not a look |
 | [17 · The one-shot song](17_ONE_SHOT_SONG.md) | One shot, one shape, and a world that changes on the beat |
 | [18 · Sound in the hits](18_SOUND_IN_THE_HITS.md) | Music, effects and loudness, and why one soundtrack beat another |
+| [19 · Nine one-off hits](19_ONE_OFF_HITS.md) | Hits against flops from the same makers. What the hero is laughed at for saves the day |
+| [20 · Pace and feeling](20_PACE_AND_FEELING.md) | Never sag; really calm, then really tense; win late. How a big moment is built |
+| [21 · Who's in the hits](21_WHO_IS_IN_THE_HITS.md) | One hero in half of the pictures, in one colour nobody else has. No kind of character goes with more views |
+| [22 · Six newer hits](22_SIX_NEWEST_HITS.md) | Strong colour that means something, the rule in one shot, bigger faces. And looks don't pick the winner |
+| [23 · What the hits are about](23_THEMES.md) | "The odd thing about you is what everybody needs", tested against flops |
+| [24 · A film for a special day](24_A_FILM_FOR_A_DAY.md) | Say the day in two seconds, and put the viewer in it |
+| [25 · The calm hero](25_THE_CALM_HERO.md) | A different kind of film: the loud one, the calm one, the hush and the climb |
 
-**Short of time?** Read 14, 15 and 16.
+**Short of time?** Read 14, 16, 19 and 22.
 
 ## How it was measured
 
@@ -89,7 +96,7 @@ Counts can differ a little between pages, because the methods improved over time
 
 ## Limits
 
-- **These pages show what the hits share, not what gets views.** We picked videos because they did well, and had no ordinary videos to compare them with.
+- **These pages show what the hits share, not what gets views.** We picked videos because they did well, and had no ordinary videos to compare them with. Analyses 19, 20 and 23, and the test at the top of 21, are the exception: 65 stories from two makers, flops included.
 - We had no figures on how long people watched. Public replies were read once, in a tiny sample ([Analysis 10](10_WANTING_THE_NEXT_PART.md)).
 - Words about feelings, and about why something works, are our reading.
 - "AI readers" and "AI viewers" are language models. They are never real people. See [viewer tests](../viewer_tests/README.md).

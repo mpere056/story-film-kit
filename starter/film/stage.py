@@ -189,6 +189,31 @@ def talkf(k, fa="talk", fb="talk2", a=0, b=99):
     return [(x[1], fa if i % 2 else fb) for i, x in enumerate(SAY[k]) if a <= i < b] + [(SAY[k][min(b, len(SAY[k])) - 1][2] + .02, None)]
 
 
+def moodf(k, mood, a=0, b=99):
+    """Talking with a feeling: the mouth moves on every word, the eyes and brows keep the mood (MOODS in bigfaces.py: calm really suspect cross cheese yikes wobble smug delight fright sad). Run bigfaces.py once first."""
+    out, W = [], SAY[k]
+    for i, (x, p, q) in enumerate(W):
+        if a <= i < b:
+            v = [c for c in x.lower() if c in "aeiouy"][:2] or ["e"]
+            out += [(p - .02 + (q - p) * j / len(v), f"b-{mood}." + {"a": "ah", "o": "oh", "u": "oh"}.get(c, "ee")) for j, c in enumerate(v)]
+            if i + 1 < len(W) and W[i + 1][1] - q > .08:                     # a gap between words: the mouth shuts
+                out.append((q, f"b-{mood}.mm"))
+    return out + [(W[min(b, len(W)) - 1][2] + .02, f"b-{mood}")]
+
+
+def not_on(names, lights_):
+    """Keep these lights off some things, for example the lamps for the faces off pale ground, which they bleach: not_on(["ground"], LSETS["night"][2:4]).
+    names: how the objects' names begin. Then light the ground by itself: a sun or moon from the side, coloured lamps behind."""
+    c = bpy.data.collections.new("unlit")
+    for o in bpy.data.objects:
+        if o.type == "MESH" and o.name.split(".")[0] in names:
+            c.objects.link(o)
+    for x in c.collection_objects:
+        x.light_linking.link_state = "EXCLUDE"
+    for l in lights_:
+        l.light_linking.receiver_collection = c
+
+
 def faces(*F):
     """(time, face) pairs in order; None = back to the face before the talking."""
     out, rest = [], "calm"

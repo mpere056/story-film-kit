@@ -17,19 +17,26 @@ bash starter/new.sh my_film
 
 That makes `films/my_film`, a copy of a tiny film to build on: [how to use it](starter/README.md).
 
-> **Not finished yet:** the sample film has not been run from start to finish in this repository, and its free voices haven't been made. Make them first with `bash voice/run.sh` in your new folder. The tools come from films we did finish, but expect to fix small things the first time.
+> **Not finished yet:** the sample film has not been run from start to finish in this repository, and its free voices haven't been made. (In December 2026 its words, clock, captions, music, mix, cut and checks were run with plain pictures in place of the rendered ones. The Blender scene itself was not.) Make them first with `bash voice/run.sh` in your new folder. The tools come from films we did finish, but expect to fix small things the first time.
 
 ## What's inside
 
 | Folder | What it is |
 |---|---|
-| [guides/](guides/) | How to do each part: story, hooks, series, camera, light, cuts, look, sound, voices, lessons |
+| [guides/](guides/) | How to do each part: story, hooks, one-offs, series, characters, camera, light, cuts, look, sound, voices, posting, lessons |
 | [analyses/](analyses/README.md) | What we measured in successful videos, and what each study teaches |
 | [starter/](starter/README.md) | A small sample film (not yet tested end to end): words, free voices, clock, scene, sound, music, cut |
 | [film_kit/](film_kit/README.md) | People, clothes, hair, faces, places, light, snow and movement for Blender, all made by code |
 | [audio_kit/](audio_kit/README.md) | Instruments and sound effects made from scratch in Python |
-| [checks/](checks/README.md) | Programs that check a shot plan and a finished film |
+| [checks/](checks/README.md) | Programs that check a script, a shot plan, the pictures, the sound and a finished film |
 | [viewer_tests/](viewer_tests/README.md) | Testing with AI viewers: what it can and can't tell you |
+
+## What's new
+
+**31 December 2026.** Lessons from a week of films and newer hits:
+- [Six newer hits](analyses/22_SIX_NEWEST_HITS.md), [who's in the hits](analyses/21_WHO_IS_IN_THE_HITS.md), [what they're about](analyses/23_THEMES.md), [films for a special day](analyses/24_A_FILM_FOR_A_DAY.md) and [the calm hero](analyses/25_THE_CALM_HERO.md).
+- New guides: [one-offs](guides/ONE_OFFS.md), [characters](guides/CHARACTERS.md), [the calm hero](guides/CALM_HERO.md), [posting](guides/POSTING.md). START_HERE and the sound, voice, light and look guides have grown.
+- New tools: a script check, a check for flashing that can make people ill, rows of pictures, a listening test for the finished mix, big faces that read on a phone, and a last polish for the pictures.
 
 ## Made with Claude
 

@@ -81,6 +81,8 @@ Never replace a viewer because of its answers. Don't read results until every se
 
 ## Before you believe a result
 
+**Never let AI viewers choose the winner.** Two of them scored 65 openings from two channels without seeing the views. On one channel their "would keep watching" went against the real views (−0.40). Plain questions with an answer you can point to were far more useful. ([Analysis 19](../analyses/19_ONE_OFF_HITS.md))
+
 1. `checks.json`: playback problems, and whether everybody simply agreed about everything.
 2. The one outcome you chose beforehand. Anything else is marked EXPLORATORY: it can suggest the next test, not settle this one.
 3. The range, not only the difference. "+30% (could be -5% to +60%)" is not a win.

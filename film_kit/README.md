@@ -9,6 +9,8 @@ Everything is made by code in Blender 5.2 (Eevee). Nothing is downloaded. **Star
 | `people.py` | `Person` and `Person2` (body, clothes, hands, hair, hat), `Chain` (scarves and plaits that swing late), `point()`, `carry()` |
 | `cast.py` | three example people: `boy()`, `girl()`, `grownup()`. **Copy one and change it** |
 | `faces.py` | paints every face: `python film_kit/faces.py`. Run it once before your first render, and again after a change to `WHO` |
+| `bigfaces.py` | 23 bigger expressions that can be told apart on a phone, and ten moods that keep their eyes while the mouth talks. Run it once, then use `"b-cheese"` like any other face |
+| `finish.py` | the last polish on finished pictures |
 | `fur.py` | real fur: Blender hair gathered into locks |
 | `places.py` | `park()`, and the parts to build another place: houses, trees, pines, lamps, stalls, fences, flags, ground. `WINTER[0] = True` before building adds snow |
 | `hits.py` | `Bang`: a star for three pictures, a flash, a ring of powder, lumps in several sizes |
@@ -23,6 +25,17 @@ Everything is made by code in Blender 5.2 (Eevee). Nothing is downloaded. **Star
 3. `bash film_kit/b.sh film_kit/look.py` shows how to take a still (its first lines say what to type).
 
 **A boy must read as a boy at phone size:** short messy hair on top, bare ears and jaw, thick low brows, a wide square jacket.
+
+## The last polish
+
+Blender's picture is flat beside a hit's. `finish.py` lets light spill softly round bright things, makes the colour richer, keeps the shape of pale ground and deepens the corners. `cut.py` in the starter does it while it joins the film:
+
+```
+python cut.py film/frames/full sound/mix.wav NAME.mp4 day                     one look
+python cut.py film/frames/full sound/mix.wav NAME.mp4 day,d:night,p4:room     night for shots starting with d, room for p4
+```
+
+`day`, `gold`, `night`, `fire` and `room`. Each has a `_rich` version with twice the glow. Try two or three on stills first: `python film_kit/finish.py IN OUT LOOK`. It can't rescue a pale scene. Colour the lights and the place first.
 
 ## Learned on the way
 

@@ -19,6 +19,11 @@ What went wrong while we made our own animated shorts, how it was noticed, and h
 | "It sounds flat" | Which sound lost its character? What disappears between words? | Match the two whole cuts in loudness. Then compare one contact, its tail, and what's under it |
 | "Better music, but worse effects" | Which layer was actually approved? | Keep that exact music. Change one family of effects against the same picture |
 | "There's static" | Your own background sound | Mute everything except the voice |
+| "It feels rushed" | How many things happen in that second? | Take one out. Don't stretch the rest |
+| "It's confusing" | Is the person doing the verb the one in the picture? Was it ever said aloud? | Play it muted, then with your eyes shut |
+| "The voices sound robotic" | Were any lines stretched, or made with different settings? | Use the raw recording at one setting |
+| "It's too bright, too glossy" | The glow and the whites you added at the end | Halve the glow, hold the whites at 92% |
+| "It doesn't have a good message" | What would somebody take home? | If there's no answer, no polish will save it. Write another story |
 
 ---
 
@@ -49,6 +54,9 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | A small joke was lost while something else was being fixed | It was missed | Compare every new version with the last one, start to finish |
 | The joke came 4 seconds and two shots after its cause | Nobody would have joined them up | Within about a second and a half, while the cause is still in the air |
 | Nothing new for three seconds after the biggest moment | A small moving rough | After the peak, keep things arriving |
+| It was 3 minutes 14 and felt long | The director | Two minutes, two and a half at most. Time the words with voices first |
+| A countdown came from nowhere | "It comes all of a sudden" | Show the clock, say what happens at zero, count from ten |
+| The danger and the person in danger were never in one picture | The director | At least one shot with both |
 
 **Ideas worth copying:** start in the middle of an action, and don't let it land yet. Show a rule by its silliest case. Show somebody's plan as a daydream with a soft white edge, so it can't be mistaken for real. Everybody looks one way and one person turns round. Show the thing nobody touched, clean and still.
 
@@ -69,6 +77,9 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | Two people at a window: we only saw the back of a head | A sheet | Put them side by side |
 | A big payoff was hidden behind somebody | A sheet | Before a payoff, move the camera until the view is clear |
 | A white ramp couldn't be seen on snow | A small test sheet | Never put a prop on its own colour. Wooden planks and lit poles showed at once |
+| The picture showed the wrong person doing it | "Wait, who caught it?" | For each line, put a finger on whoever does the verb |
+| The camera was inside a hat, a tree or a crowd | Full-size pictures, in rows | `rows.py`, six pictures of every shot |
+| A spear or a pole stood across the face that mattered | Full-size pictures | Clear a whole lane between the camera and the face |
 | A shape was mistaken for something else: a door for eyes, a bowl for a ball | Two people who had never seen the story | Test pictures only, with no sound, on somebody new. Start wide enough to say what it is |
 
 ---
@@ -94,6 +105,12 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | Bits thrown in one shot lay about in the next | A sheet | Keep each shot's flying bits in that shot |
 | Lumps round a giant hung in front of his face | Real-world gravity looks slow at that size | Big things need fewer, faster lumps |
 | Fur on a hat looked like straw | A still | Woolly knobs read as fleece. Real fur only on creatures |
+| A raised hand, seen from its edge, looked like a rude sign | A small sheet | Turn the palm to us, fingers spread |
+| People walked beside their own footprints | The director | Put the feet on the prints, one step for each |
+| A dog looked worse than the people | The director | Whoever the story turns on gets the hero's care |
+| A thrown ball floated across the street | "It looks slow" | About a second, and faster as it falls |
+| A thing that bounced off left the picture at once | Nobody saw what it hit | It stays at least a third of a second where it hit |
+| Somebody sitting showed the camera a black sole | A small sheet | Bend the knees, or let the clothes hang over |
 | Something worn slid off the body | A turn | It must follow the chest, not a fixed point |
 
 **When a cut divides a movement,** start the next shot from the exact last pose. Check grip, tilt, how full it is and which way it's going on both sides.
@@ -136,6 +153,10 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 | The real voice sounded worse than in an earlier film | The director. We'd slowed it by 14 to 18% | 8% at most ([Voices](VOICES.md)) |
 | The music pumped, had no beat, and was about 20 little pieces | A better version by somebody else | One beat for the whole film, fitted round the voice ([Sound](SOUND.md#fit-it-round-the-voice)) |
 | A word was misheard in every take | Turning takes back into text | Change the word |
+| The same splat twice, a second apart | The director | Every big hit its own sound |
+| The music fell off a cliff after the climax | Measured, then heard | Steps of 5 dB or less |
+| A cheer sounded bored | Pitch and loudness, word by word | The stress goes on the word that matters. Real voices, loud, not stretched |
+| A line was clear alone and lost in the mix | Speech-to-text on the finished mix | `hear.py` before you send it |
 | Bells sounded wrong over a song | Listening | Use only notes from the song's key |
 | Seven seconds were far too quiet for a phone, though the film's average was fine | Loudness measured every 3 seconds | Look at the whole line, not one number ([Sound](SOUND.md#6-the-final-mix)) |
 | Effects would have been buried under a song added in the app | Measuring the effects and the song separately | Set an effects-only file by its distance under the song ([Sound](SOUND.md#6-the-final-mix)) |
@@ -153,6 +174,10 @@ Our first big film looked good, was easy to follow, and still didn't hold people
 - **Count the pictures before joining them.** In our scripts a range `a-b` leaves out b, and two pictures went missing at the joins.
 - **At most two Blenders at once.** For fur, one: a furry creature took about 4 GB of a 6 GB card.
 - **12 samples looked like 24 in half the time.** Compare at full size before you believe it.
+- **Look for pictures that jumped** (`jumps.py`) and pictures cut short because the disk filled up (`damaged.py`).
+- **A film is 2 to 3 GB of full-size pictures.** Look at the free space before you start, not after it stops.
+- **Never change a shell script while it runs.** It reads itself as it goes, and does something you didn't write.
+- **Fast light and dark changes can make people ill.** A sky of ours went from day to night 29 times a second. `flashes.py` now checks every film.
 - **Check the file you send,** not the one you worked on: length, picture count, sound at both ends, last frame, black or stuck pictures.
 
 ---

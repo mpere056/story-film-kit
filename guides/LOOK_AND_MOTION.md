@@ -17,19 +17,33 @@ What good 3D and animation look like in this kind of video, how far a simple fil
 7. **The camera flies with the action,** and fast things blur.
 8. **Strong colour, real shadows.** One warm light, one cool one, and dark parts in the picture.
 
+## Two looks
+
+Everything we've studied that looks rich is one of two things. **Choose one for the film before you light anything.** Ours sat between them: bright, pale and in one colour for too long.
+
+| | Bright and busy | Dark, with one lit thing |
+|---|---|---|
+| Dark part of the picture | 29 to 44% | 55 to 59% |
+| Middle brightness | 32 to 45 | 23 to 25 |
+| What carries it | Strong colour everywhere, detail in every corner | One lamp, one face, one colour |
+| The overall colour changes | a lot: 9 to 13 between moments | slowly: about 6 |
+| The camera | travels | hardly moves |
+
+Measured in [six newer hits](../analyses/22_SIX_NEWEST_HITS.md). Turning the colour up afterwards doesn't get you there.
+
 ## How far off is a plain film?
 
 | | Half a Sword | Hero | Four early films of ours | Aim |
 |---|---|---|---|---|
-| Picture with nothing in it | 22% | 36% | 34 to 63% | 40% or less |
-| Strength of colour (0 to 100) | 51 | 62 | 16 to 23 | 35 to 70 |
-| Dark part of the picture | 34% | 53% | 3 to 6% | 15 to 60% |
-| Middle brightness (0 to 100) | 41 | 27 | 67 to 78 | 25 to 60 |
+| Picture with nothing in it | 22% | 36% | 34 to 63% | 45% or less |
+| Strength of colour (0 to 100) | 51 | 62 | 16 to 23 | 45 to 75 |
+| Dark part of the picture | 34% | 53% | 3 to 6% | 22 to 60% |
+| Middle brightness (0 to 100) | 41 | 27 | 67 to 78 | 23 to 50 |
 | Whole picture moving | 3.4 | 2.9 | 0.3 to 0.8 | 1.5 to 5 |
 | Liveliest part moving | 7.0 | 7.3 | 1.9 to 2.7 | 4.5 to 10 |
 | Pictures a second | 30 | 60 | 24 | 30 |
 
-"Moving" is measured between pictures about a twelfth of a second apart. Cuts add to it, so it flatters films with many cuts, such as Hero. `look_check.py` in [checks](../checks/README.md) measures all of this. A good number is not a good picture: LOW or HIGH only says "look here first". Pale ground, such as snow or sand, makes a film paler than these two will ever be. It doesn't excuse 3% dark.
+"Moving" is measured between pictures about a twelfth of a second apart. Cuts add to it, so it flatters films with many cuts, such as Hero. `look_check.py` in [checks](../checks/README.md) measures all of this, and how far the overall colour moves from moment to moment. Its aims went up in December 2026, after the newer hits. A good number is not a good picture: LOW or HIGH only says "look here first". Pale ground, such as snow or sand, makes a film paler than these two will ever be. It doesn't excuse 3% dark.
 
 ## 1. The people
 
@@ -43,7 +57,9 @@ What a hero at this level is made of, for example: about 30 separate hair spikes
 - **Fingers for anyone who holds something in a close shot.** If they wear mittens, give them a seam, a cuff and a closed grip.
 - **Hair: 25 or more pieces with a pointed end,** in 3 or 4 sizes, with streaks lighter and darker than the base.
 - **Eyes have weight.** A dark upper lid line, a coloured eye with a light spot and thin brows that move, or just plain black dots. Both work. Pick one style for a whole series.
-- **The face changes about once a sentence,** and the eyes go to the thing before the head does.
+- **The face changes about once a sentence,** in the newest hits nearly every line, and the eyes go to the thing before the head does.
+- **Make faces that read on a phone.** Look at them at 60 pixels wide. Mouths up to half the head, one eye doing something different from the other, brows that travel, and the head tips with the feeling. `bigfaces.py` in the [film kit](../film_kit/README.md) paints 23.
+- **Gold is a metal,** not a yellow: dark and light parts side by side, and something around it to reflect.
 
 ## 2. Surfaces
 
@@ -69,6 +85,9 @@ Worth copying as *techniques*: rust that is a colour, a roughness and a bitten e
 - **The ground has a pattern.** Coloured tiles, grass, cracked slabs. It shows speed, and it makes feet look planted.
 - **Build one place really well and turn round in it.** One town square can serve 30 seconds: castle one way, town the other, sea the third.
 - **Crowds are cheap copies,** each with its own hat, colour and pose. Everyone does something.
+- **Crowds face us,** or whatever they're looking at. Two loose rows with a lane to the hero read better than a packed block.
+- **Something huge needs four things:** something small beside it, its own light, slow movement, and a top or bottom that leaves the picture.
+- **A wide shot is checked at full size.** From far away look for: shimmering fine detail, one repeated house, an empty middle, edges where the ground stops, and people too small to find. Fewer and bigger shapes, in two or three tones, look cleaner than many small ones.
 - **Something always floats:** dust, leaves, butterflies, embers, confetti.
 
 ## 4. How things move
@@ -90,6 +109,8 @@ Worth copying as *techniques*: rust that is a colour, a roughness and a bitten e
 - **The other person reacts.** The body flinches, the crowd jumps, the banner shakes.
 - **Nobody freezes.** Standing still means breathing, a small sway, a blink every 2 to 4 seconds and a glance.
 - **Blur everything fast.** It's why one or two pictures are enough for a swing.
+- **Real speeds.** A thrown ball crosses a street in about a second. A falling thing speeds up all the way: with `q` the time left before landing, its height is `foot + v*q - g*q*q/2`. Often the last third of a second is all we need to see.
+- **Hands that clap meet on the picture where the sound is,** and stay together for a third of a second. So does anything that hits and stops.
 
 ## The hit
 
@@ -103,6 +124,10 @@ Half a Sword uses this for every hit and only changes the size. It works for any
 6. **After:** the camera jolts for 3 to 5 pictures, the hero holds the pose, dust hangs for about a second, and the damage stays.
 
 **Make a ladder by adding layers, not only size.** ×1 bounces off. ×5 cracks it. ×20 blows it apart, and the number on screen grows too. Later, ×1 is a small bubble, ×10 a white shock on the ground, ×300 breaks the ground and lights the whole wood red.
+
+**The biggest hit of the film gets five more:** one or two pictures of the *whole* frame changed; rings and a star as wide as the frame; the camera chases what was hit; the effect reaches everybody in the place; and then the thing that matters falls into the quiet, bounces twice and lies still.
+
+**An action scene, shot by shot:** wide, so we know who is where · the wind-up, close · the swing, from the side · the hit, from the front · the face of whoever it happened to · wide again, to see what changed. Always the same way across the picture.
 
 **The one odd picture.** Just before the big blow lands in Hero, the picture turns into white lines on black for a tenth of a second. Once a film, at most. One change, never a flicker: strobing can harm people.
 
@@ -184,3 +209,4 @@ Before a film goes out:
 - [ ] Something soft arrives late in every shot with a moving person.
 - [ ] Hand-overs, left-over props, and hair sinking into coats: looked at picture by picture ([Production lessons](PRODUCTION_LESSONS.md#props-and-bodies)).
 - [ ] Any close-up of a page or sign is painted.
+- [ ] Not too glossy. If people say "too bright" or "too shiny", halve the glow and hold the whites at about 92%. Use one dark-corner effect, not two.

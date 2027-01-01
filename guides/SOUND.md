@@ -28,6 +28,33 @@ You need any music program that can write notes and export a file, some effects 
 
 ## 2. The music
 
+### The order to work in
+This order took a soundtrack of ours from "the rest is good" to liked, in three rounds.
+
+1. **List the big moments and the stops, with their times,** in one file that the music and the effects both read.
+2. **Write one tune shaped like what the story does.** Something thrown goes up. A walk walks.
+3. **Do the first five seconds as a job of their own.**
+4. **For every hit, write down how big it is, how far away, and whether we're waiting for it.** Then choose the sound.
+5. **Measure, then listen.**
+6. **Somebody has notes? Change only what they name.** Keep the rest exactly as it was.
+
+### The first five seconds
+- **Bang on the first picture, then step back,** so there's somewhere to build to.
+- **Bass from the start.** In two hits and our best-liked film the first three seconds have as much bass (30 to 120 Hz) as the rest or more, with 6 to 13 thumps in six seconds. [`opening.py`](../checks/README.md) counts them.
+- **A tiny hole before the first big hit,** a tenth of a second, and the hit 15 to 20 dB above that hole.
+
+### Energy without more notes
+- **Energy is a steady beat and deep bass,** not many quick notes. A busy climax sounds rushed.
+- **Let one tune play for most of the film.** When we swapped ideas at every scene, it stopped feeling like one film. Follow the pictures with *how much* is playing.
+- **Each scene can still have its own kind of music** (plucked, marching, held strings) if the beat and the speed stay.
+- **The speed of the music fits the speed of the voice.**
+- **After a peak, walk away.** Steps of 5 dB or less. A cliff sounds like a mistake.
+- **After a line that shows something new,** leave a third to two thirds of a second before the next one, with the music alone.
+- **A count can have its own speed.** A countdown on the film's beat was too quick to follow.
+- **Joining two styles?** Same speed, same notes, and one sound that never stops across the join.
+- **A dark scene can hold one low note** under the talking for a minute.
+- **Save the deepest bass** for a few hits.
+
 ### Fit it round the voice
 Speech lives mostly between 400 Hz and 3.5 kHz. **Go under and over the voice, never through it.** This is the change that helped our best film most. The better version of the music had:
 
@@ -85,6 +112,8 @@ These come from estimates on finished mixes, which are weak evidence. Change the
 ### Build an effect from layers
 - **The click,** exactly on the picture. **The body,** which says what it's made of and how heavy it is. **The tail,** which says where we are.
 - **Design past the hit.** A crash has an approach, a break, flying pieces and a softer landing. A knock has a hollow panel behind the sharp contact. The loudest contact goes on the visible landing.
+- **No two big hits near each other are the same sound.** The same splat twice sounds like a copy. Change the size, the wetness, the distance.
+- **Size is weight under 200 Hz plus a longer tail,** not just more volume.
 - **After the hit, what's still moving?** A flying piece, a ringing pot and a settled chair should end differently. Save a sharp cut-off for something that really stops.
 - **Every thump needs something above 280 Hz,** or a phone won't play it at all.
 - **Tell things apart by material before loudness.** If two objects both sound like clicks, change what's vibrating, the pitch or the tail. A watch is small, bright metal; a room clock is a lower wooden case.
@@ -115,7 +144,7 @@ These come from estimates on finished mixes, which are weak evidence. Change the
 
 **A pause needs a reason the viewer can feel.** Decide what they're waiting for: an answer, something they've noticed, something they can't quite hear, something familiar. Then decide what stops, what carries on through the gap, and what answers it.
 
-- **Before the line that turns the story: about half a second of nearly nothing.** It works because the scene before was full.
+- **Before the line that turns the story: about half a second of nearly nothing, once or twice in a film.** It works because the scene before was full. One-off hits mostly don't pause there at all ([Analysis 20](../analyses/20_PACE_AND_FEELING.md)).
 - **Withhold the reply.** Somebody asks, and nobody answers yet.
 - **Keep one tiny sound alive** in a long stop: a watch, a crackle, a crumb falling.
 - **Leave one small world sound at a quiet ending,** after the music has gone.
@@ -126,6 +155,8 @@ These come from estimates on finished mixes, which are weak evidence. Change the
 
 ## 5. The voice in the mix
 
+- **Listen to the finished mix with a speech program,** not only the voice alone: `hear.py` in [checks](../checks/README.md) puts what it heard beside the script.
+- **A big crowd shout** needs two leaders exactly together, six times louder than the crowd, and the crowd loud and happy behind them. Let the other effects step back 10 dB under it. Never stretch crowd words: they turn into robots.
 - **The storyteller is dry and in the middle.** No echo. Cut everything under about 85 Hz.
 - **The world is wet.** Quoted lines and effects carry the room: a phone, a radio, a tunnel, a closed door. So nobody confuses the storyteller with a character, even with no moving mouths. Filter settings are in [Voices](VOICES.md#phone-radio-and-other-filters).
 - **Quoted lines** sit level with the storyteller or up to 2 dB under.

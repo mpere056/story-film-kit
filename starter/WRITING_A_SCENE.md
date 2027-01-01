@@ -59,7 +59,7 @@ A pose is a few numbers. Say only what changes. `alive([(time, pose, ease), ...]
 `faces((0, "calm"), (HIT, "wow"), *talkf("a2"))`: a time and a face. `talkf` moves the mouth on every word of a line.
 
 - The faces: calm, smile, grin, laugh, laugho, proud, wow, oh, flat, deadpan, firm, grit, sly, sly2, whisper, talk, talk2, sing, blink, grinblink, side, side2, deadside, deadside2, up, upgrin, down, downo, worry, sad, sadown, hope, kind
-- The pictures are in `film_kit/faces/` after `python film_kit/faces.py`. A face that isn't there stops the script.
+- The pictures are in `film_kit/faces/` after `python film_kit/faces.py`. A face that isn't there stops the script. For bigger ones that read on a phone, run `python film_kit/bigfaces.py` and write `"b-gasp"`; `moodf("a2", "cheese")` talks with a feeling.
 
 ## Who there is
 

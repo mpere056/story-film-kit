@@ -264,6 +264,20 @@ Keep flakes out of a box round the face, and dimmer than the eyes' white spark. 
 
 ---
 
+## Lighting pale ground (snow, sand, a white floor)
+
+What gave us the most trouble, and what fixed it.
+
+- **The lamps that light the faces bleach the ground.** Keep them off it: Blender's light linking lets a lamp skip chosen objects (`not_on()` in the [starter](../starter/README.md)'s `stage.py`).
+- **Then light the ground by itself:** the sun or moon low and from the side, so every bump has a shadow, and one or two coloured lamps behind the people.
+- **Write a colour line for each scene:** the colour, where it comes from, what it means. "Green, from the sign, she's lying."
+- **Test four colours in one picture** before you choose. Put them side by side at phone size.
+- **At night, make one lit square** (a window's light on the ground, a lantern's ring) and put the story inside it. Night needs more light than you think: if the face isn't the brightest thing, add a lamp of its own.
+- **Grading isn't the fix.** Richer colour added afterwards gives you a stronger number and the same white picture.
+- **One dark-corner effect.** Two of them make brown corners.
+- **Shadows cost time.** Turn them off for small lamps that nobody would miss them from.
+- **Fireworks and sparks** glow at about 3 to 4 times white. More, and they turn into white blobs.
+
 ## Seven checks for every shot
 
 1. Squint. Is the person the first thing you see?
