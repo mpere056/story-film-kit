@@ -284,3 +284,17 @@ def park():
     picket((-15, 8.2), (-2.4, 8.2), 1), picket((2.4, 8.2), (15, 8.2), 2)
     lampset([(-6.4, 7.0), (6.6, 7.2)])
     bunting((-13, 5, 11.6), (13.6, 5.5, 12.2), 2.4)
+
+
+def lights(sun, col, e, sky_, fill_col, fill, warm=("#FFE0B8", 260), rim=("#9CC4FF", 900)):
+    """Sun, a painted sky, and two soft lights that follow whoever the shot is about. Returns a function place(at, k) to move them."""
+    s = lamp_("SUN", col, e)
+    aim(s, sun, (0, 0, 0))
+    sky(sky_, fill_col, fill)
+    a, b = lamp_("AREA", warm[0], warm[1], size=5), lamp_("AREA", rim[0], rim[1], size=4)
+    def place(at, k=1.0, side=1):
+        x, y, z = at
+        aim(a, (x - 4 * side * k, y - 9 * k, z + 2.5 * k), at), aim(b, (x - 7 * side * k, y + 6 * k, z + 6 * k), at)
+        a.data.energy, b.data.energy = warm[1] * k * k, rim[1] * k * k
+    place((0, 0, 4))
+    return place

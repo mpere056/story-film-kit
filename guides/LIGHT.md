@@ -278,6 +278,12 @@ What gave us the most trouble, and what fixed it.
 - **Shadows cost time.** Turn them off for small lamps that nobody would miss them from.
 - **Fireworks and sparks** glow at about 3 to 4 times white. More, and they turn into white blobs.
 
+## Three light mistakes we only saw at full size
+
+- **A side view washed out.** A navy coat turned violet and a teal jumper turned mint. The soft lights were fixed to the person's side, and the camera then stood on the other one. Place the lights from the camera, every shot (`use()` in `starter/film/stage.py` does this).
+- **A glow with a dark dot in the middle.** The round glow was built as rings, and the first ring had a hole in it. Start at the very centre.
+- **A flash that hid what it was for.** When two hands touch, the burst of light goes behind them, on the line from the camera through the hands. In front, it wipes them out.
+
 ## Seven checks for every shot
 
 1. Squint. Is the person the first thing you see?

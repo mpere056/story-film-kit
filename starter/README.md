@@ -1,6 +1,6 @@
 # The starter: a tiny film to build on
 
-> **Not tested end to end yet.** The sample's voices haven't been made, so do step 3 before step 4.
+> **Each part has been tested, but not yet all together as one finished film.** The sample's voices haven't been made, so do step 3 before step 4.
 
 Six seconds, two people, one balloon full of flour, four shots. It covers every step, from the words to a finished video. **Make your copy, get it running, then replace its words and shots with yours.** The rules for each step are in [START_HERE](../START_HERE.md). This page is only the commands.
 
@@ -35,7 +35,7 @@ All commands below run from your new folder. **Writing the scene is the hard par
 | Something passes from hand to hand without jumping | `handover()` in `film/stage.py`, used in shot p1 |
 | A hand lands exactly on a thing or a person | `reach_()`, shots p1 and p3 |
 | Talking mouths on the right words | `talkf("a2")`, shot p2. With a feeling: `moodf("a2", "cheese")`, after running `bigfaces.py` |
-| Lamps that bleach pale ground | `not_on(["ground"], LSETS["night"][2:4])` in `film/stage.py` (not run in this repository yet) |
+| Lamps that bleach pale ground | `not_on(["ground"], LSETS["night"][2:4])` in `film/stage.py` |
 | Words that cover a sign or a face in one shot | `AT` in `captions.py` |
 | A burst with a flash, lumps and powder | `bang.at()`, shot p3 |
 | A funny touch straight after its cause | `LUMP` in `film/when.py`, shot p3 |

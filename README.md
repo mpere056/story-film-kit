@@ -17,7 +17,7 @@ bash starter/new.sh my_film
 
 That makes `films/my_film`, a copy of a tiny film to build on: [how to use it](starter/README.md).
 
-> **Not finished yet:** the sample film has not been run from start to finish in this repository, and its free voices haven't been made. (In December 2026 its words, clock, captions, music, mix, cut and checks were run with plain pictures in place of the rendered ones. The Blender scene itself was not.) Make them first with `bash voice/run.sh` in your new folder. The tools come from films we did finish, but expect to fix small things the first time.
+> **Not finished yet:** every part of the sample film has been run here, but not yet all together as one finished film, and its free voices haven't been made. (Its Blender scene was checked and rendered small on 1 January 2027. Its words, clock, captions, music, mix, cut and checks were run with plain pictures and stand-in voices.) Make them first with `bash voice/run.sh` in your new folder. The tools come from films we did finish, but expect to fix small things the first time.
 
 ## What's inside
 
@@ -25,7 +25,7 @@ That makes `films/my_film`, a copy of a tiny film to build on: [how to use it](s
 |---|---|
 | [guides/](guides/) | How to do each part: story, hooks, one-offs, series, characters, camera, light, cuts, look, sound, voices, posting, lessons |
 | [analyses/](analyses/README.md) | What we measured in successful videos, and what each study teaches |
-| [starter/](starter/README.md) | A small sample film (not yet tested end to end): words, free voices, clock, scene, sound, music, cut |
+| [starter/](starter/README.md) | A small sample film (each part tested, not yet one finished film): words, free voices, clock, scene, sound, music, cut |
 | [film_kit/](film_kit/README.md) | People, clothes, hair, faces, places, light, snow and movement for Blender, all made by code |
 | [audio_kit/](audio_kit/README.md) | Instruments and sound effects made from scratch in Python |
 | [checks/](checks/README.md) | Programs that check a script, a shot plan, the pictures, the sound and a finished film |
